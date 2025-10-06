@@ -1,0 +1,233 @@
+.contenr {
+  width: 70%;
+  margin: auto;
+}
+.py {
+  padding-block: 80px;
+}
+.all {
+  width: 100%;
+}
+.flaot-r {
+  float: right;
+}
+.flaot-l {
+  float: left;
+}
+.clear {
+  clear: both;
+}
+.align {
+  text-align: center;
+}
+div img {
+  width: 100%;
+  border-radius: 5%;
+}
+.all .img {
+  width: 35%;
+  margin-inline: 90px;
+  border-radius: 5%;
+}
+.text {
+  width: 40%;
+}
+.button .button1 {
+  padding: 4%;
+  background-color: black;
+  color: azure;
+  border-radius: 5%;
+}
+.button .button2 {
+  padding: 4%;
+  background-color: transparent;
+  border-radius: 5%;
+}
+.Why-choose {
+  width: 100%;
+}
+.s1 {
+  background-color: rgb(187, 248, 227);
+  width: 30%;
+  margin: 15px;
+}
+.s2 {
+  background-color: rgb(165, 227, 229);
+  width: 30%;
+  margin: 15px;
+}
+.s3 {
+  background-color: rgb(216, 214, 160);
+  width: 30%;
+  margin: 15px;
+  padding-bottom: 20px;
+}
+.head {
+  padding-top: 20%;
+}
+.a1 .img {
+  width: 24%;
+  padding: 15px;
+  margin: 30px;
+  border-radius: 25%;
+  background-color: #f7f7f7;
+}
+.a2 .img {
+  width: 24%;
+  padding: 15px;
+  margin: 30px;
+  border-radius: 49%;
+  background-color: #f3f3f3;
+}
+.a3 .img {
+  width: 24%;
+  padding: 15px;
+  margin: 30px;
+  border-radius: 25%;
+  background-color: #f8f2f2;
+}
+
+.a1 {
+  width: 50%;
+  background-color: rgb(93, 157, 197);
+  border-radius: 15px;
+  margin: 50px;
+  padding: 1px;
+}
+.a2 {
+  width: 50%;
+  background-color: rgb(5, 112, 17);
+  border-radius: 15px;
+  margin: 50px;
+  padding: 1px;
+}
+.a3 {
+  width: 50%;
+  background-color: rgb(159, 141, 49);
+  border-radius: 15px;
+  margin: 50px;
+  padding: 1px;
+}
+.More-Than {
+  width: 100%;
+}
+.More-Than .img {
+  width: 45%;
+  padding-top: 40px;
+}
+.Group-Classes {
+  width: 50%;
+  padding-left: 5px;
+  margin-bottom: 50px;
+}
+.Group,
+.Nutrition,
+.Recovery {
+  border-left: 5px solid #000;
+  padding: 0 0 10px 10px;
+}
+.Active {
+  background-color: rgb(166, 200, 203);
+  border-radius: 10px;
+  margin-top: 50px;
+}
+.A1 {
+  padding: 20px;
+  margin-left: 70px;
+}
+
+.A2 {
+  padding: 20px;
+  margin-left: 100px;
+}
+.A3 {
+  margin-right: 100px;
+  padding: 20px;
+}
+.A4 {
+  padding: 20px;
+  margin-right: 70px;
+}
+.David {
+  background-color: rgb(222, 209, 196);
+  width: 28%;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 10px;
+}
+.Mike {
+  background-color: rgb(203, 191, 179);
+  width: 28%;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 10px;
+}
+.James {
+  background-color: rgb(211, 197, 184);
+  width: 28%;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 20px;
+}
+.Our .img {
+  width: 20%;
+  padding-right: 10px;
+}
+
+.p {
+  padding-bottom: 20px;
+  border-radius: 20px;
+}
+
+.p img {
+  border-radius: 50%;
+}
+.t1 {
+  padding-right: 30px;
+}
+.align .button1 {
+  width: 100%;
+  padding: 4%;
+  background-color: black;
+  color: azure;
+  border-radius: 5%;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  margin: 5px;
+  padding: 20px;
+}
+.ancer {
+  background-color: black;
+  color: white;
+  padding-bottom: 60px;
+}
+.ancer a {
+  text-decoration-line: none;
+  color: aliceblue;
+}
+.a a {
+  display: block;
+  padding-bottom: 15px;
+  color: aliceblue;
+}
+.texx,
+.links,
+.Info {
+  width: 30%;
+  padding: 15px;
+}
+.Aa a {
+  padding-left: 10px;
+}
+.line {
+  border-bottom: 1px solid #d9c7c7;
+}
+.FitCore {
+  padding-top: 5px;
+}
+.bor {
+  padding-top: 40px;
+}
